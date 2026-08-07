@@ -1,0 +1,11 @@
+Inbox/
+Library/
+Could not add/
+Binder.pdf
+Binder.building.pdf
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+.venv/
